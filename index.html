@@ -1,8 +1,96 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <body>
-      Hello Kelvin!!
-    </body>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
+  <body>
+    <main class="calculator" aria-label="Calculator">
+      <section class="display" aria-live="polite">
+        <div class="display-history">120 + 45</div>
+        <div class="display-current">165</div>
+      </section>
+
+      <section class="keypad" aria-label="Calculator keypad">
+        <button type="button" class="btn btn-util" data-action="clear">
+          AC
+        </button>
+        <button
+          type="button"
+          class="btn btn-util"
+          data-action="delete"
+          aria-label="Delete"
+        >
+          DEL
+        </button>
+        <button
+          type="button"
+          class="btn btn-util"
+          data-action="percent"
+          aria-label="Percent"
+        >
+          %
+        </button>
+        <button
+          type="button"
+          class="btn btn-op"
+          data-op="/"
+          aria-label="Divide"
+        >
+          ÷
+        </button>
+
+        <button type="button" class="btn" data-num="7">7</button>
+        <button type="button" class="btn" data-num="8">8</button>
+        <button type="button" class="btn" data-num="9">9</button>
+        <button
+          type="button"
+          class="btn btn-op"
+          data-op="*"
+          aria-label="Multiply"
+        >
+          ×
+        </button>
+
+        <button type="button" class="btn" data-num="4">4</button>
+        <button type="button" class="btn" data-num="5">5</button>
+        <button type="button" class="btn" data-num="6">6</button>
+        <button
+          type="button"
+          class="btn btn-op"
+          data-op="-"
+          aria-label="Subtract"
+        >
+          −
+        </button>
+
+        <button type="button" class="btn" data-num="1">1</button>
+        <button type="button" class="btn" data-num="2">2</button>
+        <button type="button" class="btn" data-num="3">3</button>
+        <button type="button" class="btn btn-op" data-op="+" aria-label="Add">
+          +
+        </button>
+
+        <button type="button" class="btn btn-zero" data-num="0">0</button>
+        <button
+          type="button"
+          class="btn"
+          data-num="."
+          aria-label="Decimal point"
+        >
+          .
+        </button>
+        <button
+          type="button"
+          class="btn btn-equals"
+          data-action="equals"
+          aria-label="Equals"
+        >
+          =
+        </button>
+      </section>
+    </main>
+  </body>
 </html>
