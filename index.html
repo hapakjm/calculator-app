@@ -9,8 +9,8 @@
   <body>
     <main class="calculator" aria-label="Calculator">
       <section class="display" aria-live="polite">
-        <div class="display-history">120 + 45</div>
-        <div class="display-current">165</div>
+        <div class="display-history">9 + 27</div>
+        <div class="display-current">36</div>
       </section>
 
       <section class="keypad" aria-label="Calculator keypad">
@@ -28,7 +28,7 @@
         <button
           type="button"
           class="btn btn-util"
-          data-action="percent"
+          data-num="%"
           aria-label="Percent"
         >
           %
@@ -92,5 +92,7 @@
         </button>
       </section>
     </main>
+
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>
