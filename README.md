@@ -33,8 +33,9 @@ This project is a hands-on learning exercise focused on building a real-world fr
 - [x] Two-line display area (expression history + current value)
 - [x] 4×5 keypad grid with accessible button labels (`aria-label`)
 - [x] Hover, active, and focus-visible states
-- [ ] Basic arithmetic operations (`+`, `−`, `×`, `÷`)
-- [ ] Clear (`AC`), delete (`DEL`), decimal (`.`), and percent (`%`) actions
+- [x] Button-driven basic arithmetic operations (`+`, `−`, `×`, `÷`)
+- [x] Clear (`AC`), delete (`DEL`), decimal (`.`), and percent (`%`) controls
+- [ ] Reliable decimal and percent calculations, plus input edge cases
 - [ ] Keyboard input support
 - [ ] Light / dark theme toggle
 
@@ -42,7 +43,7 @@ This project is a hands-on learning exercise focused on building a real-world fr
 
 - **HTML5** — Semantic markup and accessibility
 - **CSS3** — Flexbox, CSS Grid, and custom properties
-- **Vanilla JavaScript** — Application state and DOM interaction _(in progress)_
+- **Vanilla JavaScript** — Button input, expression handling, and arithmetic evaluation
 - **Vite** — Local development server and production bundler
 
 ## Getting Started
@@ -87,6 +88,7 @@ calculator-app/
 │   ├── calculator-layout-references/  # Design & layout references
 │   └── screenshots/                   # App preview screenshots
 ├── src/
+│   ├── main.js                       # Calculator input and calculation logic
 │   └── style.css                      # Theme variables, layout, and button styles
 ├── index.html                         # Calculator markup and structure
 ├── package.json                       # Project metadata and scripts
@@ -95,8 +97,7 @@ calculator-app/
 
 ## Roadmap
 
-- [ ] Add `src/main.js` with state-driven rendering
-- [ ] Handle edge cases (divide by zero, repeated decimals, chained operations)
+- [ ] Improve calculation and input edge cases (decimals, percent, delete after equals, divide by zero)
 - [ ] Add keyboard shortcuts
 - [ ] Add unit tests for calculation logic _(optional)_
 - [ ] Deploy live demo (e.g., GitHub Pages or Vercel)
